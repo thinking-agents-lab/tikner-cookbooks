@@ -1,0 +1,4 @@
+# Tikner Skills Cookbook Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
