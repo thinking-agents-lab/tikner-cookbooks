@@ -1,0 +1,3 @@
+packready==0.4.0
+nbformat>=5.10,<6
+packaging>=24
